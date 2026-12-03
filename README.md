@@ -1,3 +1,5 @@
+<p align="center"><b>Français</b> &nbsp;·&nbsp; <a href="README.en.md">English</a></p>
+
 # Rase
 
 Éditeur d'images dans le navigateur pour rogner, annoter et effacer des zones avant de partager une capture.
