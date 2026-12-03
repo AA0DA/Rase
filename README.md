@@ -29,7 +29,3 @@ python -m http.server
 ```
 
 Puis ouvrir `http://localhost:8000`.
-
-## Mise en ligne avec GitHub Pages
-
-Dans le dépôt : **Settings > Pages > Deploy from a branch**, branche `main`, dossier `/ (root)`.
