@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data: blob:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Rogner, annoter et effacer définitivement des zones d'une image, directement dans le navigateur. Rien n'est envoyé sur un serveur.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235b8cff'/%3E%3Crect x='6' y='12' width='20' height='8' rx='1' fill='%23111'/%3E%3C/svg%3E">
+<title>Rase</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="open">Ouvrir</button>
+  <button id="paste" title="Ctrl+V">Coller</button>
+  <button id="insert" title="Ajouter une image par-dessus">+ Image</button>
+  <button id="undo" title="Annuler (Ctrl+Z)">↶</button>
+  <button id="redo" title="Rétablir (Ctrl+Y)">↷</button>
+  <span id="dims"></span>
+  <span class="space"></span>
+  <button id="zout" title="Dézoomer">−</button>
+  <button id="zlabel" title="Ajuster à la fenêtre (0)">Ajuster</button>
+  <button id="zin" title="Zoomer (Ctrl+molette)">+</button>
+  <button id="save" title="Ctrl+S">Télécharger</button>
+  <button id="copy" class="primary" title="Ctrl+C">Copier l'image</button>
+  <input type="file" id="file" accept="image/*" hidden>
+</header>
+<nav id="tools"></nav>
+<main id="main">
+  <div id="empty">
+    <h1>Colle ou dépose une image</h1>
+    <div><kbd>Ctrl</kbd> + <kbd>V</kbd> pour coller · glisser-déposer · ou clique ici</div>
+    <div><kbd>Ctrl</kbd> + <kbd>C</kbd> pour copier le résultat</div>
+    <div class="hint">Tout reste sur ton ordinateur.</div>
+  </div>
+  <div id="stage" hidden><canvas id="view"></canvas><canvas id="over"></canvas></div>
+</main>
+<aside id="props"></aside>
+<div id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
