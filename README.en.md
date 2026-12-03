@@ -1,3 +1,5 @@
+<p align="center"><b>English</b> &nbsp;·&nbsp; <a href="README.md">Français</a></p>
+
 # Rase
 
 In-browser image editor for cropping, annotating, and erasing areas before sharing a screenshot.
